@@ -16,6 +16,14 @@
       "price": "350.00",
       "status": "0"
     },
+    "AACN|35134|20261217|EXECUTIVE": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "08:00 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "0"
+    },
     "AACN|35134|20261217|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "08:00 AM",
@@ -23,14 +31,6 @@
       "cat": "LOUNGES",
       "price": "295.00",
       "status": "0"
-    },
-    "AACN|35134|20261217|EXECUTIVE": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "08:00 AM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "1"
     },
     "AACN|35135|20261217|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
@@ -64,19 +64,19 @@
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35136|20261217|EXECUTIVE": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "02:00 PM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "0"
-    },
     "AACN|35136|20261217|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "02:00 PM",
       "date": "20261217",
       "cat": "LOUNGES",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AACN|35136|20261217|EXECUTIVE": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "02:00 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "0"
     },
@@ -88,19 +88,19 @@
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35137|20261217|EXECUTIVE": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "05:00 PM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "2"
-    },
     "AACN|35137|20261217|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "05:00 PM",
       "date": "20261217",
       "cat": "LOUNGES",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AACN|35137|20261217|EXECUTIVE": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "05:00 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "0"
     },
@@ -126,7 +126,7 @@
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "295.00",
-      "status": "1"
+      "status": "0"
     },
     "AACN|35139|20261217|GOLD": {
       "venue": "Aparna Cinemas: Nallagandla",
@@ -136,6 +136,14 @@
       "price": "350.00",
       "status": "0"
     },
+    "AACN|35139|20261217|EXECUTIVE": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "11:05 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "0"
+    },
     "AACN|35139|20261217|LOUNGES": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "11:05 PM",
@@ -143,14 +151,6 @@
       "cat": "LOUNGES",
       "price": "295.00",
       "status": "0"
-    },
-    "AACN|35139|20261217|EXECUTIVE": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "11:05 PM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "1"
     },
     "APNS|6330|20261217|GOLD": {
       "venue": "Aparna Cinemas: Shamshabad",
@@ -166,7 +166,7 @@
       "date": "20261217",
       "cat": "CLASSIC",
       "price": "295.00",
-      "status": "1"
+      "status": "0"
     },
     "APNS|6330|20261217|LOUNGES": {
       "venue": "Aparna Cinemas: Shamshabad",
@@ -174,7 +174,7 @@
       "date": "20261217",
       "cat": "LOUNGES",
       "price": "295.00",
-      "status": "1"
+      "status": "0"
     },
     "APNS|6331|20261217|GOLD": {
       "venue": "Aparna Cinemas: Shamshabad",
@@ -198,7 +198,7 @@
       "date": "20261217",
       "cat": "LOUNGES",
       "price": "295.00",
-      "status": "2"
+      "status": "0"
     },
     "APNS|6332|20261217|GOLD": {
       "venue": "Aparna Cinemas: Shamshabad",
@@ -222,7 +222,7 @@
       "date": "20261217",
       "cat": "LOUNGES",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "APNS|6333|20261217|GOLD": {
       "venue": "Aparna Cinemas: Shamshabad",
@@ -247,30 +247,6 @@
       "cat": "LOUNGES",
       "price": "295.00",
       "status": "2"
-    },
-    "APNS|6334|20261217|GOLD": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "08:00 PM",
-      "date": "20261217",
-      "cat": "GOLD",
-      "price": "350.00",
-      "status": "0"
-    },
-    "APNS|6334|20261217|CLASSIC": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "08:00 PM",
-      "date": "20261217",
-      "cat": "CLASSIC",
-      "price": "295.00",
-      "status": "1"
-    },
-    "APNS|6334|20261217|LOUNGES": {
-      "venue": "Aparna Cinemas: Shamshabad",
-      "time": "08:00 PM",
-      "date": "20261217",
-      "cat": "LOUNGES",
-      "price": "295.00",
-      "status": "1"
     },
     "APNS|6335|20261217|GOLD": {
       "venue": "Aparna Cinemas: Shamshabad",
