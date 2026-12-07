@@ -264,19 +264,19 @@
       "price": "350.00",
       "status": "0"
     },
-    "AACN|35138|20261217|LOUNGES": {
-      "venue": "Aparna Cinemas: Nallagandla",
-      "time": "08:00 PM",
-      "date": "20261217",
-      "cat": "LOUNGES",
-      "price": "295.00",
-      "status": "0"
-    },
     "AACN|35138|20261217|EXECUTIVE": {
       "venue": "Aparna Cinemas: Nallagandla",
       "time": "08:00 PM",
       "date": "20261217",
       "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "0"
+    },
+    "AACN|35138|20261217|LOUNGES": {
+      "venue": "Aparna Cinemas: Nallagandla",
+      "time": "08:00 PM",
+      "date": "20261217",
+      "cat": "LOUNGES",
       "price": "295.00",
       "status": "0"
     },
@@ -374,7 +374,7 @@
       "date": "20261217",
       "cat": "ROYAL",
       "price": "354.00",
-      "status": "1"
+      "status": "2"
     },
     "IGMH|90119|20261217|EXECUTIVE": {
       "venue": "INOX: GSM Mall, Hyderabad",
@@ -470,7 +470,7 @@
       "date": "20261217",
       "cat": "ROYAL",
       "price": "354.00",
-      "status": "1"
+      "status": "2"
     },
     "IGMH|90122|20261217|EXECUTIVE": {
       "venue": "INOX: GSM Mall, Hyderabad",
